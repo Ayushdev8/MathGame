@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>mathsGame</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        
+    </head>
+    <body>
+        
+        <header class="headerbox">
+            <div class="title">Maths <a href=""><mark>Game</mark></a>
+            </div>
+            <div class="empty">
+                <input id="searchbox" type="search" width="50px" height="50px" placeholder="search Game">
+                <input id="submit" type="submit">
+            </div>
+
+        </header>
+        <div class="container">
+            <div id="score">
+                score: <span id="scorevalue">0</span>
+            </div>
+            <div class="Correct">
+                Correct
+            </div>
+            <div class="wrong">
+                Try again
+                
+            </div>
+            <div class="question">
+                <span class="num1"></span><span class="operator"></span><span class="num2"></span>
+            </div>
+            <div class="instruction">
+                click on the correct answer
+            </div>
+            <div class="choice">
+                <div id="box1" class="box"></div>
+                <div id="box2" class="box"></div>
+                <div id="box3" class="box"></div>
+                <div id="box4" class="box"></div>
+            </div>
+            <div id="start">
+                <p>Start Game</p>
+            </div>
+            <div class="Time">
+                Time Remaining:<span class="Timevalue"></span>sec
+            </div>
+            <div class="gameover">
+                <p>GAME OVER!</p>
+                <p>YOUR SCORE IS <span class="value">0</span></p>
+            </div>
+
+            
+        </div>
+        <div id="butt">
+            <button>click me</button>
+        </div>
+        <script src="maths.js"></script>
+        
+    </body>
+</html>
